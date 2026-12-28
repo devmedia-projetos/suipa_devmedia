@@ -788,3 +788,26 @@ footer {
     padding: 1.5rem 1.25rem;
   }
 }
+/* ===========================
+   ESPAÇO EDUCATIVO ANIMAL
+=========================== */
+.espaco-educativo { background: var(--azul-suave); padding: 5rem 2.5rem; }
+.educativos-cards .card { flex: 1 1 15rem; }
+.educativo-interacoes { max-width: 80rem; margin: 2rem auto 0; display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 1.5rem; align-items: start; }
+.educativo-painel { background: var(--branco); border: 1px solid var(--borda); border-radius: 10px; padding: 2rem; box-shadow: 0 2px 12px rgba(30,95,168,.08); min-width: 0; }
+.educativo-painel h3 { font-size: 1.2rem; margin-bottom: .75rem; }
+.educativo-painel > p, .educativo-painel details p { color: var(--texto-secundario); line-height: 1.65; margin-bottom: 1rem; }
+.educativo-painel fieldset { border: 0; border-top: 1px solid var(--borda); margin-top: 1.25rem; padding-top: 1rem; }
+.educativo-painel legend { font-weight: bold; padding-top: .75rem; line-height: 1.5; }
+.educativo-painel label { display: flex; align-items: baseline; gap: .55rem; padding: .45rem 0; cursor: pointer; line-height: 1.5; }
+.educativo-painel input { accent-color: var(--azul-principal); }
+.educativo-acoes { display: flex; gap: .75rem; flex-wrap: wrap; margin-top: 1.5rem; }
+.educativo-acoes .btn-secundario { cursor: pointer; background: var(--branco); }
+.quiz-resultado:not(:empty) { background: var(--azul-suave); color: var(--azul-escuro); padding: 1rem; border-radius: 6px; margin-top: 1rem; line-height: 1.5; }
+.educativo-painel details { border-top: 1px solid var(--borda); padding: 1rem 0; }
+.educativo-painel details:first-of-type { margin-top: 1rem; }
+.educativo-painel summary { cursor: pointer; color: var(--azul-escuro); font-weight: bold; line-height: 1.5; }
+.educativo-painel details p { margin: .75rem 0 0; }
+.espaco-educativo :focus-visible { outline: 3px solid var(--azul-claro); outline-offset: 3px; }
+@media (max-width: 768px) { .espaco-educativo { padding: 3rem 1.5rem; } .educativo-interacoes { grid-template-columns: 1fr; } }
+@media (max-width: 480px) { .espaco-educativo { padding: 2.5rem 1.25rem; } .educativo-painel { padding: 1.25rem; } }

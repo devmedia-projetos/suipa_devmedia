@@ -28,6 +28,7 @@
       <ul class="menu-links" id="menu-aberto">
         <li><a href="#header" class="menu-fechar">✕</a></li>
         <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#espaco-educativo">Espaço Educativo</a></li>
         <li><a href="#como-ajudar">Como ajudar</a></li>
         <li><a href="#abrigo">O Abrigo</a></li>
         <li><a href="#contato">Contato</a></li>
@@ -90,7 +91,40 @@
     </div>
   </section>
 
-  <!-- COMO AJUDAR -->
+      <!-- ESPAÇO EDUCATIVO ANIMAL -->
+    <section class="espaco-educativo" id="espaco-educativo" aria-labelledby="educativo-titulo">
+      <div class="secao-cabecalho">
+        <span class="secao-eyebrow">Aprenda e compartilhe</span>
+        <h2 id="educativo-titulo">Espaço Educativo Animal</h2>
+        <p>Pequenas atitudes fazem a diferença. Explore dicas, descubra mitos e teste seus conhecimentos sobre proteção animal.</p>
+      </div>
+      <div class="cards educativos-cards">
+        <article class="card"><div class="card-icone" aria-hidden="true">🏡</div><h3>Adoção responsável</h3><p>Antes de adotar, considere tempo, espaço, custos e compromisso por toda a vida do animal.</p></article>
+        <article class="card"><div class="card-icone" aria-hidden="true">🥣</div><h3>Cuidados diários</h3><p>Água fresca, alimentação adequada, abrigo, atividades e acompanhamento veterinário são essenciais.</p></article>
+        <article class="card"><div class="card-icone" aria-hidden="true">🐾</div><h3>Respeito e bem-estar</h3><p>Respeite os limites de cada animal, ofereça segurança e procure orientação profissional quando necessário.</p></article>
+      </div>
+      <div class="educativo-interacoes">
+        <div class="educativo-painel">
+          <h3>🧠 Quiz: você sabe cuidar?</h3>
+          <p>Escolha uma alternativa em cada pergunta e descubra sua pontuação.</p>
+          <form id="quiz-animal">
+            <fieldset><legend>1. O que considerar antes de adotar?</legend><label><input type="radio" name="q1" value="a" required> Apenas a aparência</label><label><input type="radio" name="q1" value="b"> Tempo, custos e responsabilidade</label><label><input type="radio" name="q1" value="c"> Somente o tamanho</label></fieldset>
+            <fieldset><legend>2. Qual cuidado é importante diariamente?</legend><label><input type="radio" name="q2" value="a" required> Disponibilizar água fresca</label><label><input type="radio" name="q2" value="b"> Deixar o animal sem abrigo</label><label><input type="radio" name="q2" value="c"> Ignorar mudanças de comportamento</label></fieldset>
+            <fieldset><legend>3. Se um animal apresentar sinais de doença, o ideal é:</legend><label><input type="radio" name="q3" value="a" required> Dar remédio humano por conta própria</label><label><input type="radio" name="q3" value="b"> Esperar sempre, sem observar</label><label><input type="radio" name="q3" value="c"> Buscar orientação veterinária</label></fieldset>
+            <div class="educativo-acoes"><button class="btn-primario" type="submit">Ver resultado</button><button class="btn-secundario" type="reset">Refazer</button></div>
+            <p id="quiz-resultado" class="quiz-resultado" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+        <div class="educativo-painel">
+          <h3>💡 Mitos e verdades</h3>
+          <p>Toque nas perguntas para descobrir a explicação.</p>
+          <details><summary>Animais adultos podem se adaptar a um novo lar?</summary><p><strong>Verdade!</strong> Com paciência, rotina e acolhimento, animais adultos também podem se adaptar a novas famílias.</p></details>
+          <details><summary>Todo animal precisa de água fresca diariamente?</summary><p><strong>Verdade!</strong> Água limpa e disponível é um cuidado básico para cães e gatos.</p></details>
+          <details><summary>Adotar é um compromisso de curto prazo?</summary><p><strong>Mito!</strong> A adoção exige responsabilidade durante toda a vida do animal.</p></details>
+        </div>
+      </div>
+    </section>
+    <!-- COMO AJUDAR -->
   <section class="como-ajudar" id="como-ajudar">
     <div class="secao-cabecalho">
       <span class="secao-eyebrow">Faça parte</span>
@@ -192,5 +226,6 @@
     </div>
   </footer>
 
+<script src="educativo.js" defer></script>
 </body>
 </html>
